@@ -1,39 +1,57 @@
-# Hi there, I'm Amri 👋  
-
-🎓 Undergraduate at **University of Moratuwa**  
-💻 Passionate about **Software Development | Web Development | .NET | React | Laravel | Next.js**  
-⚡ Love building projects that solve real-world problems  
-
+# Hi, I'm Amri 👋
+ 
+Final-year **BSc (Hons) IT & Management** undergraduate at the **University of Moratuwa**, Sri Lanka.
+I spent a year as a **Developer Intern at Digital400**, building enterprise systems on **.NET, Azure and Next.js**, and I'm now digging into **applied AI/ML**.
+ 
 ---
-
-## 🚀 About Me  
-- 🌱 Currently exploring **.NET ecosystem** and **Next.js**  
-- 🛠️ Experienced with **React, Laravel, Java, C, TypeScript**   
-
+ 
+## 💼 Experience
+ 
+**Developer Intern — Digital400** · 1 year
+- Built and maintained services in a **.NET microservices** setup on **Azure** (Service Bus, Container Apps / Container App Jobs)
+- Worked on full-stack features with **Next.js + ASP.NET Core**, including BFF-style authentication
+ 
 ---
-
-## 🛠️ Tech Stack  
-**Languages & Frameworks**  
-- Java, C, JavaScript, TypeScript  
-- React, Next.js, Laravel, ASP.NET Core  
-- MySQL, EF Core  
-
-**Tools**  
-- Git & GitHub  
-- XAMPP, Postman  
-- Photoshop, Figma  
-
+ 
+## 🛠️ Tech Stack
+ 
+**Backend & Cloud**
+<br/>
+<img src="https://skillicons.dev/icons?i=dotnet,cs,azure,docker,postgres,mysql&perline=8" />
+ 
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind&perline=8" />
+ 
+**AI / ML**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,sklearn&perline=8" />
+ 
+**Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman,figma&perline=8" />
+ 
 ---
-
-## 📊 GitHub Stats  
-![Amri's GitHub stats](https://github-readme-stats.vercel.app/api?username=Amri2002&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amri2002&layout=compact&theme=tokyonight)  
-
+ 
+## 🌱 Right Now
+ 
+- 🤖 Learning applied ML by shipping real models, not just notebooks
+- 🔬 Working on my final-year research project
+- ☁️ Getting deeper into Azure and cloud-native architecture
+ 
 ---
-
-## 📫 Connect with Me  
-- 📧 Email: [muhammedamri2002@gmail.com](mailto:muhammedamri2002@gmail.com)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/muhammed-amri-068241251/)
+ 
+## 📊 GitHub Stats
+ 
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Amri2002&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amri2002&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+ 
 ---
-
-⭐️ From [Amri](https://github.com/Amri2002)
+ 
+## 📫 Connect
+ 
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammedamri2002@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-amri-068241251/)
+ 
